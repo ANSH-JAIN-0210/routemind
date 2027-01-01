@@ -6,12 +6,14 @@ from fastapi import FastAPI, HTTPException, Header
 from pydantic import BaseModel, Field
 from .policy import Model, Router, context
 from .release import Ledger
+from .resilience import Breaker
 
 app=FastAPI(title="RouteMind research gateway")
 lock=Lock()
 router=None
 observations={}
 MAX_PENDING=10000
+breaker=Breaker()
 
 def get_router():
     global router
@@ -60,12 +62,16 @@ async def route(req:Request,authorization:str|None=Header(default=None)):
     if os.getenv("ROUTEMIND_ENABLE_LIVE")!="1":
         return {"mode":"plan_only","decision":selection}
     from litellm import acompletion
+    if not breaker.acquire(selection["model"]):
+        raise HTTPException(503,"selected provider circuit open")
     started=time.monotonic()
     try:
         result=await acompletion(model=selection["model"],messages=[{"role":"user","content":req.prompt}],
                                  max_tokens=req.max_tokens,timeout=30,num_retries=0)
     except Exception:
+        breaker.complete(selection["model"],False)
         raise HTTPException(502,"provider call failed") from None
+    breaker.complete(selection["model"],True)
     request_id=secrets.token_urlsafe(18)
     with lock:
         if len(observations)>=MAX_PENDING: observations.pop(next(iter(observations)))

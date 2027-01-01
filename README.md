@@ -1,6 +1,6 @@
-# RouteMind — research prototype v0.3
+# RouteMind — Self-Optimizing LLM Gateway v1.0
 
-An experimental quality-aware routing layer designed to use LiteLLM's Python SDK for provider calls. This is an independent extension, **not a fork or upstream contribution yet**. Base project: https://github.com/BerriAI/litellm. The SDK and provider integration are optional; no provider credentials or LLM calls are required for the replay demo.
+A research release and interactive routing-control lab. An experimental quality-aware routing layer designed to use LiteLLM's Python SDK for provider calls. This is an independent extension, **not a fork or upstream contribution yet**. Base project: https://github.com/BerriAI/litellm. The SDK and provider integration are optional; no provider credentials or LLM calls are required for the replay demo.
 
 ## Quick start (Python 3.10+)
 ```bash
@@ -96,3 +96,34 @@ python -m research.release_sprout --validation validation-00000-of-00001.parquet
 ```
 This runner requires the source data, not bundled; the v0.3 published-data
 experiment is pending. See the report for statistical and operational limits.
+
+
+## v1.0 — Research control plane and interactive lab
+
+```bash
+pip install fastapi uvicorn
+python -m research.v1_benchmark
+python -m unittest discover -s tests -v
+uvicorn routemind.demo:app --host 0.0.0.0 --port 8080
+```
+
+Visit http://localhost:8080 for Time Machine, release comparison, workflow
+optimizer, shadow planning and the published-outcome replay. API docs at /docs.
+The public lab is stateless: no credentials, prompts or paid provider calls.
+For the authenticated opt-in local gateway use the separate
+`routemind.gateway:app` command above.
+
+- Three independent cohorts: candidate construction, release audit and test.
+- Per-slice counterfactual comparison and quality debt.
+- Budgeted paired shadow plans; no automatic inference.
+- Sequential workflow planner with cost, latency and additive failure bound.
+- Provider circuit breaker in the local gateway, fail closed without bypassing
+  an audited route.
+- Public interactive dashboard and Docker packaging.
+
+Five-seed synthetic migration benchmark: 150,000 rows, 50,000 held-out,
+55% mean scenario saving, 92.174% gated vs 92.316% baseline success.
+The separate prior SPROUT replay used published model outcomes, not newly
+generated completions. See [v1 report](research/V1_REPORT.md) for limitations.
+This is not a production-grade distributed service; no v1 live LLM calls or
+customer traffic have been tested.
