@@ -1,0 +1,273 @@
+{
+  "kind": "SYNTHETIC smoke test; not real model inference",
+  "seed": 42,
+  "delay": 5,
+  "feedback_rate": 0.8,
+  "floor": 0.75,
+  "strategies": {
+    "cheap": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.5633333333333334,
+        "total_cost": 1500,
+        "mean_cost": 1,
+        "cost_per_success": 1.7751479289940828,
+        "p95_latency_ms": 200,
+        "model_counts": {
+          "small": 1500
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.5366666666666666,
+          "total_cost": 600,
+          "mean_cost": 1,
+          "cost_per_success": 1.8633540372670807,
+          "p95_latency_ms": 200,
+          "model_counts": {
+            "small": 600
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 0.5811111111111111,
+          "total_cost": 900,
+          "mean_cost": 1,
+          "cost_per_success": 1.7208413001912046,
+          "p95_latency_ms": 200,
+          "model_counts": {
+            "small": 900
+          },
+          "budget_overruns": 0
+        }
+      }
+    },
+    "strong": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.9566666666666667,
+        "total_cost": 12000,
+        "mean_cost": 8,
+        "cost_per_success": 8.362369337979095,
+        "p95_latency_ms": 900,
+        "model_counts": {
+          "large": 1500
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.9466666666666667,
+          "total_cost": 4800,
+          "mean_cost": 8,
+          "cost_per_success": 8.450704225352112,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 600
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 0.9633333333333334,
+          "total_cost": 7200,
+          "mean_cost": 8,
+          "cost_per_success": 8.304498269896193,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 900
+          },
+          "budget_overruns": 0
+        }
+      }
+    },
+    "random": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.7706666666666667,
+        "total_cost": 6069,
+        "mean_cost": 4.046,
+        "cost_per_success": 5.25,
+        "p95_latency_ms": 900,
+        "model_counts": {
+          "large": 507,
+          "small": 483,
+          "medium": 510
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.71,
+          "total_cost": 2452,
+          "mean_cost": 4.086666666666667,
+          "cost_per_success": 5.755868544600939,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "small": 179,
+            "large": 202,
+            "medium": 219
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 0.8111111111111111,
+          "total_cost": 3617,
+          "mean_cost": 4.018888888888889,
+          "cost_per_success": 4.954794520547945,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 305,
+            "small": 304,
+            "medium": 291
+          },
+          "budget_overruns": 0
+        }
+      }
+    },
+    "static": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.8433333333333334,
+        "total_cost": 5704,
+        "mean_cost": 3.8026666666666666,
+        "cost_per_success": 4.509090909090909,
+        "p95_latency_ms": 900,
+        "model_counts": {
+          "large": 390,
+          "small": 373,
+          "medium": 737
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.715,
+          "total_cost": 2290,
+          "mean_cost": 3.816666666666667,
+          "cost_per_success": 5.337995337995338,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 162,
+            "medium": 278,
+            "small": 160
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 0.9288888888888889,
+          "total_cost": 3414,
+          "mean_cost": 3.7933333333333334,
+          "cost_per_success": 4.083732057416268,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 228,
+            "small": 213,
+            "medium": 459
+          },
+          "budget_overruns": 0
+        }
+      }
+    },
+    "adaptive": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.93,
+        "total_cost": 8828,
+        "mean_cost": 5.8853333333333335,
+        "cost_per_success": 6.32831541218638,
+        "p95_latency_ms": 900,
+        "model_counts": {
+          "large": 994,
+          "small": 321,
+          "medium": 185
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.9016666666666666,
+          "total_cost": 3784,
+          "mean_cost": 6.306666666666667,
+          "cost_per_success": 6.99445471349353,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 440,
+            "small": 108,
+            "medium": 52
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 0.9488888888888889,
+          "total_cost": 5044,
+          "mean_cost": 5.604444444444445,
+          "cost_per_success": 5.9063231850117095,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 554,
+            "small": 213,
+            "medium": 133
+          },
+          "budget_overruns": 0
+        }
+      }
+    },
+    "oracle": {
+      "overall": {
+        "n": 1500,
+        "accuracy": 0.9973333333333333,
+        "total_cost": 3572,
+        "mean_cost": 2.3813333333333335,
+        "cost_per_success": 2.3877005347593583,
+        "p95_latency_ms": 900,
+        "model_counts": {
+          "large": 154,
+          "medium": 497,
+          "small": 849
+        },
+        "budget_overruns": 0
+      },
+      "phases": {
+        "shift": {
+          "n": 600,
+          "accuracy": 0.9933333333333333,
+          "total_cost": 1648,
+          "mean_cost": 2.7466666666666666,
+          "cost_per_success": 2.7651006711409396,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "small": 326,
+            "medium": 174,
+            "large": 100
+          },
+          "budget_overruns": 0
+        },
+        "stable": {
+          "n": 900,
+          "accuracy": 1.0,
+          "total_cost": 1924,
+          "mean_cost": 2.137777777777778,
+          "cost_per_success": 2.137777777777778,
+          "p95_latency_ms": 900,
+          "model_counts": {
+            "large": 54,
+            "medium": 323,
+            "small": 523
+          },
+          "budget_overruns": 0
+        }
+      }
+    }
+  }
+}

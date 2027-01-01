@@ -1,0 +1,1639 @@
+{
+  "source": "https://huggingface.co/datasets/CARROT-LLM-Routing/SPROUT",
+  "kind": "published inference outcome replay; no live inference",
+  "sha256": {
+    "validation": "c0d710427c0c902f8283c02fc1cf9f10416f51cb183c99ea92e3f633f8db9862",
+    "test": "d40ac32d71b5716cd8b7f5c33c05612c3b111a3a1ed855a6e9504ad0bd54948f"
+  },
+  "n_validation": 6636,
+  "n_test": 6637,
+  "excluded": {
+    "validation": 0,
+    "test": 0
+  },
+  "success_rule": "published judge score >= 0.8",
+  "pricing": "illustrative USD per million input/output tokens, not billed charges",
+  "prices": {
+    "openai-gpt-4o-mini": [
+      0.15,
+      0.6
+    ],
+    "openai-gpt-4o": [
+      2.5,
+      10.0
+    ],
+    "aws-claude-3-5-sonnet-v1": [
+      3.0,
+      15.0
+    ]
+  },
+  "latency": null,
+  "ordering": "test domain blocks, random permutation within domains, seed 42",
+  "feedback": "5-request delay, 80% independently observed chosen model labels",
+  "calibration_cost_not_charged": true,
+  "best_validation": "openai-gpt-4o",
+  "cheapest_validation": "openai-gpt-4o-mini",
+  "strategies": {
+    "cheap": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.8200994425192105,
+        "mean_judge_score": 0.8072171161669429,
+        "estimated_cost_usd": 2.2670371499999997,
+        "cost_per_success_usd": 0.0004165050799191622,
+        "model_counts": {
+          "openai-gpt-4o-mini": 6637
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.48936170212765956,
+          "mean_judge_score": 0.48617021276595745,
+          "estimated_cost_usd": 0.03747495,
+          "cost_per_success_usd": 0.0008146728260869566,
+          "model_counts": {
+            "openai-gpt-4o-mini": 94
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.6304347826086957,
+          "mean_judge_score": 0.6304347826086957,
+          "estimated_cost_usd": 0.0157353,
+          "cost_per_success_usd": 0.000542596551724138,
+          "model_counts": {
+            "openai-gpt-4o-mini": 46
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.6052631578947368,
+          "mean_judge_score": 0.6052631578947368,
+          "estimated_cost_usd": 0.007053149999999999,
+          "cost_per_success_usd": 0.0003066586956521739,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.5384615384615384,
+          "mean_judge_score": 0.5384615384615384,
+          "estimated_cost_usd": 0.0098598,
+          "cost_per_success_usd": 0.0004695142857142857,
+          "model_counts": {
+            "openai-gpt-4o-mini": 39
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.6687358916478555,
+          "mean_judge_score": 0.665293453724605,
+          "estimated_cost_usd": 0.47804474999999996,
+          "cost_per_success_usd": 0.00040341329113924046,
+          "model_counts": {
+            "openai-gpt-4o-mini": 1772
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.825497287522604,
+          "mean_judge_score": 0.8246835443037974,
+          "estimated_cost_usd": 0.4707669,
+          "cost_per_success_usd": 0.0005156263964950712,
+          "model_counts": {
+            "openai-gpt-4o-mini": 1106
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.800561797752809,
+          "mean_judge_score": 0.7997191011235955,
+          "estimated_cost_usd": 0.13721415,
+          "cost_per_success_usd": 0.00048145315789473685,
+          "model_counts": {
+            "openai-gpt-4o-mini": 356
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9213598901098901,
+          "mean_judge_score": 0.8959478021978022,
+          "estimated_cost_usd": 1.01867175,
+          "cost_per_success_usd": 0.00037967638837122625,
+          "model_counts": {
+            "openai-gpt-4o-mini": 2912
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9736842105263158,
+          "mean_judge_score": 0.9578947368421052,
+          "estimated_cost_usd": 0.0053716499999999995,
+          "cost_per_success_usd": 0.00014517972972972971,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 0.9487179487179487,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.03491055,
+          "cost_per_success_usd": 0.0009435283783783783,
+          "model_counts": {
+            "openai-gpt-4o-mini": 39
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.006082799999999999,
+          "cost_per_success_usd": 0.00025344999999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9666666666666667,
+          "estimated_cost_usd": 0.00251835,
+          "cost_per_success_usd": 0.00016789,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9,
+          "estimated_cost_usd": 0.006610799999999999,
+          "cost_per_success_usd": 0.00041317499999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.8,
+          "mean_judge_score": 0.8,
+          "estimated_cost_usd": 0.0036188999999999995,
+          "cost_per_success_usd": 0.00030157499999999994,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.0026007,
+          "cost_per_success_usd": 0.00010002692307692308,
+          "model_counts": {
+            "openai-gpt-4o-mini": 27
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.0021425999999999997,
+          "cost_per_success_usd": 9.739090909090908e-05,
+          "model_counts": {
+            "openai-gpt-4o-mini": 22
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9947368421052631,
+          "estimated_cost_usd": 0.0040605,
+          "cost_per_success_usd": 0.00021371052631578947,
+          "model_counts": {
+            "openai-gpt-4o-mini": 19
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.875,
+          "mean_judge_score": 0.8833333333333333,
+          "estimated_cost_usd": 0.0042537,
+          "cost_per_success_usd": 0.00020255714285714286,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9941176470588236,
+          "estimated_cost_usd": 0.002052,
+          "cost_per_success_usd": 0.00012070588235294118,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.7058823529411765,
+          "mean_judge_score": 0.7000000000000001,
+          "estimated_cost_usd": 0.01799385,
+          "cost_per_success_usd": 0.0014994874999999998,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        }
+      }
+    },
+    "best_validation": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.8624378484254934,
+        "mean_judge_score": 0.8482145547687208,
+        "estimated_cost_usd": 33.1564725,
+        "cost_per_success_usd": 0.0057925353773584905,
+        "model_counts": {
+          "openai-gpt-4o": 6637
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.5212765957446809,
+          "mean_judge_score": 0.5138297872340426,
+          "estimated_cost_usd": 0.5193025,
+          "cost_per_success_usd": 0.010598010204081633,
+          "model_counts": {
+            "openai-gpt-4o": 94
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.6739130434782609,
+          "mean_judge_score": 0.6739130434782609,
+          "estimated_cost_usd": 0.242805,
+          "cost_per_success_usd": 0.007832419354838709,
+          "model_counts": {
+            "openai-gpt-4o": 46
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.42105263157894735,
+          "mean_judge_score": 0.42105263157894735,
+          "estimated_cost_usd": 0.1132425,
+          "cost_per_success_usd": 0.00707765625,
+          "model_counts": {
+            "openai-gpt-4o": 38
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.6153846153846154,
+          "mean_judge_score": 0.6076923076923076,
+          "estimated_cost_usd": 0.15495,
+          "cost_per_success_usd": 0.00645625,
+          "model_counts": {
+            "openai-gpt-4o": 39
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.8002257336343115,
+          "mean_judge_score": 0.7963318284424379,
+          "estimated_cost_usd": 7.0764225,
+          "cost_per_success_usd": 0.0049904248942172075,
+          "model_counts": {
+            "openai-gpt-4o": 1772
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.8209764918625678,
+          "mean_judge_score": 0.8204339963833635,
+          "estimated_cost_usd": 6.985855,
+          "cost_per_success_usd": 0.007693672907488987,
+          "model_counts": {
+            "openai-gpt-4o": 1106
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.848314606741573,
+          "mean_judge_score": 0.8469101123595506,
+          "estimated_cost_usd": 2.3004625,
+          "cost_per_success_usd": 0.007617425496688742,
+          "model_counts": {
+            "openai-gpt-4o": 356
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9330357142857143,
+          "mean_judge_score": 0.9054258241758242,
+          "estimated_cost_usd": 14.3128025,
+          "cost_per_success_usd": 0.00526786989326463,
+          "model_counts": {
+            "openai-gpt-4o": 2912
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9473684210526315,
+          "mean_judge_score": 0.9289473684210526,
+          "estimated_cost_usd": 0.0787375,
+          "cost_per_success_usd": 0.002187152777777778,
+          "model_counts": {
+            "openai-gpt-4o": 38
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9615384615384616,
+          "estimated_cost_usd": 0.5678025,
+          "cost_per_success_usd": 0.014559038461538462,
+          "model_counts": {
+            "openai-gpt-4o": 39
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 0.9583333333333334,
+          "mean_judge_score": 0.9583333333333334,
+          "estimated_cost_usd": 0.09423,
+          "cost_per_success_usd": 0.00409695652173913,
+          "model_counts": {
+            "openai-gpt-4o": 24
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.98,
+          "estimated_cost_usd": 0.0379425,
+          "cost_per_success_usd": 0.0025294999999999996,
+          "model_counts": {
+            "openai-gpt-4o": 15
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.8823529411764706,
+          "mean_judge_score": 0.8764705882352941,
+          "estimated_cost_usd": 0.0996,
+          "cost_per_success_usd": 0.006639999999999999,
+          "model_counts": {
+            "openai-gpt-4o": 17
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.9333333333333333,
+          "mean_judge_score": 0.9266666666666666,
+          "estimated_cost_usd": 0.053745,
+          "cost_per_success_usd": 0.0038389285714285717,
+          "model_counts": {
+            "openai-gpt-4o": 15
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9407407407407408,
+          "estimated_cost_usd": 0.042635,
+          "cost_per_success_usd": 0.0016398076923076924,
+          "model_counts": {
+            "openai-gpt-4o": 27
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.03488,
+          "cost_per_success_usd": 0.0015854545454545455,
+          "model_counts": {
+            "openai-gpt-4o": 22
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9789473684210527,
+          "estimated_cost_usd": 0.064845,
+          "cost_per_success_usd": 0.003412894736842105,
+          "model_counts": {
+            "openai-gpt-4o": 19
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.9583333333333334,
+          "mean_judge_score": 0.9375,
+          "estimated_cost_usd": 0.058855,
+          "cost_per_success_usd": 0.002558913043478261,
+          "model_counts": {
+            "openai-gpt-4o": 24
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9411764705882353,
+          "estimated_cost_usd": 0.02921,
+          "cost_per_success_usd": 0.001825625,
+          "model_counts": {
+            "openai-gpt-4o": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.6470588235294118,
+          "mean_judge_score": 0.611764705882353,
+          "estimated_cost_usd": 0.2881475,
+          "cost_per_success_usd": 0.026195227272727273,
+          "model_counts": {
+            "openai-gpt-4o": 17
+          }
+        }
+      }
+    },
+    "random": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.8436040379689619,
+        "mean_judge_score": 0.8291698056350761,
+        "estimated_cost_usd": 29.498078,
+        "cost_per_success_usd": 0.005268454724057867,
+        "model_counts": {
+          "aws-claude-3-5-sonnet-v1": 2285,
+          "openai-gpt-4o-mini": 2139,
+          "openai-gpt-4o": 2213
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.48936170212765956,
+          "mean_judge_score": 0.4819148936170213,
+          "estimated_cost_usd": 0.39793085,
+          "cost_per_success_usd": 0.008650670652173913,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 33,
+            "openai-gpt-4o-mini": 36,
+            "openai-gpt-4o": 25
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.7391304347826086,
+          "mean_judge_score": 0.7391304347826086,
+          "estimated_cost_usd": 0.22077175,
+          "cost_per_success_usd": 0.006493286764705882,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 16,
+            "openai-gpt-4o-mini": 14,
+            "openai-gpt-4o": 16
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.5263157894736842,
+          "mean_judge_score": 0.5263157894736842,
+          "estimated_cost_usd": 0.1225816,
+          "cost_per_success_usd": 0.00612908,
+          "model_counts": {
+            "openai-gpt-4o": 12,
+            "openai-gpt-4o-mini": 12,
+            "aws-claude-3-5-sonnet-v1": 14
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.6153846153846154,
+          "mean_judge_score": 0.6128205128205129,
+          "estimated_cost_usd": 0.1466895,
+          "cost_per_success_usd": 0.0061120625,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 14,
+            "openai-gpt-4o-mini": 16,
+            "openai-gpt-4o": 9
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.7505643340857788,
+          "mean_judge_score": 0.7468961625282167,
+          "estimated_cost_usd": 5.8323933,
+          "cost_per_success_usd": 0.0043852581203007515,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 598,
+            "openai-gpt-4o": 611,
+            "openai-gpt-4o-mini": 563
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.810126582278481,
+          "mean_judge_score": 0.8088607594936709,
+          "estimated_cost_usd": 4.8060362,
+          "cost_per_success_usd": 0.005363879687500001,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 383,
+            "openai-gpt-4o-mini": 347,
+            "openai-gpt-4o": 376
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.8202247191011236,
+          "mean_judge_score": 0.8182584269662921,
+          "estimated_cost_usd": 1.4355031,
+          "cost_per_success_usd": 0.004916106506849315,
+          "model_counts": {
+            "openai-gpt-4o-mini": 112,
+            "aws-claude-3-5-sonnet-v1": 116,
+            "openai-gpt-4o": 128
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9271978021978022,
+          "mean_judge_score": 0.8986607142857143,
+          "estimated_cost_usd": 15.2169246,
+          "cost_per_success_usd": 0.005635898,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 1020,
+            "openai-gpt-4o-mini": 956,
+            "openai-gpt-4o": 936
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9736842105263158,
+          "mean_judge_score": 0.9605263157894737,
+          "estimated_cost_usd": 0.08479185,
+          "cost_per_success_usd": 0.0022916716216216217,
+          "model_counts": {
+            "openai-gpt-4o": 13,
+            "openai-gpt-4o-mini": 13,
+            "aws-claude-3-5-sonnet-v1": 12
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 0.9743589743589743,
+          "mean_judge_score": 0.9564102564102565,
+          "estimated_cost_usd": 0.5357231,
+          "cost_per_success_usd": 0.014097976315789474,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 15,
+            "openai-gpt-4o-mini": 8,
+            "openai-gpt-4o": 16
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 0.9583333333333334,
+          "mean_judge_score": 0.9708333333333333,
+          "estimated_cost_usd": 0.0852455,
+          "cost_per_success_usd": 0.0037063260869565216,
+          "model_counts": {
+            "openai-gpt-4o-mini": 7,
+            "openai-gpt-4o": 10,
+            "aws-claude-3-5-sonnet-v1": 7
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9933333333333333,
+          "estimated_cost_usd": 0.04201895,
+          "cost_per_success_usd": 0.002801263333333333,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 6,
+            "openai-gpt-4o": 7,
+            "openai-gpt-4o-mini": 2
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9117647058823529,
+          "estimated_cost_usd": 0.07658374999999999,
+          "cost_per_success_usd": 0.0047864843749999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 9,
+            "aws-claude-3-5-sonnet-v1": 5,
+            "openai-gpt-4o": 3
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.8,
+          "mean_judge_score": 0.8,
+          "estimated_cost_usd": 0.037559050000000004,
+          "cost_per_success_usd": 0.0031299208333333338,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 4,
+            "openai-gpt-4o-mini": 7,
+            "openai-gpt-4o": 4
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9518518518518518,
+          "estimated_cost_usd": 0.0505463,
+          "cost_per_success_usd": 0.0019440884615384616,
+          "model_counts": {
+            "openai-gpt-4o-mini": 8,
+            "aws-claude-3-5-sonnet-v1": 10,
+            "openai-gpt-4o": 9
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.04997005,
+          "cost_per_success_usd": 0.0022713659090909093,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 9,
+            "openai-gpt-4o": 10,
+            "openai-gpt-4o-mini": 3
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9736842105263158,
+          "estimated_cost_usd": 0.05603605,
+          "cost_per_success_usd": 0.002949265789473684,
+          "model_counts": {
+            "openai-gpt-4o-mini": 7,
+            "aws-claude-3-5-sonnet-v1": 4,
+            "openai-gpt-4o": 8
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.9166666666666666,
+          "mean_judge_score": 0.9125,
+          "estimated_cost_usd": 0.07951065,
+          "cost_per_success_usd": 0.003614120454545455,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 10,
+            "openai-gpt-4o": 8,
+            "openai-gpt-4o-mini": 6
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9352941176470588,
+          "estimated_cost_usd": 0.03017535,
+          "cost_per_success_usd": 0.001885959375,
+          "model_counts": {
+            "openai-gpt-4o": 7,
+            "aws-claude-3-5-sonnet-v1": 5,
+            "openai-gpt-4o-mini": 5
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.6470588235294118,
+          "mean_judge_score": 0.611764705882353,
+          "estimated_cost_usd": 0.1910865,
+          "cost_per_success_usd": 0.017371499999999998,
+          "model_counts": {
+            "openai-gpt-4o": 5,
+            "aws-claude-3-5-sonnet-v1": 4,
+            "openai-gpt-4o-mini": 8
+          }
+        }
+      }
+    },
+    "static": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.8564110290794034,
+        "mean_judge_score": 0.8430616242278137,
+        "estimated_cost_usd": 10.6757511,
+        "cost_per_success_usd": 0.0018782109605911328,
+        "model_counts": {
+          "aws-claude-3-5-sonnet-v1": 211,
+          "openai-gpt-4o-mini": 4654,
+          "openai-gpt-4o": 1772
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.5,
+          "mean_judge_score": 0.4925531914893617,
+          "estimated_cost_usd": 0.71517,
+          "cost_per_success_usd": 0.015216382978723403,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 94
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.6739130434782609,
+          "mean_judge_score": 0.6739130434782609,
+          "estimated_cost_usd": 0.37114199999999997,
+          "cost_per_success_usd": 0.011972322580645161,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 46
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.6052631578947368,
+          "mean_judge_score": 0.6052631578947368,
+          "estimated_cost_usd": 0.007053149999999999,
+          "cost_per_success_usd": 0.0003066586956521739,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.5897435897435898,
+          "mean_judge_score": 0.5897435897435898,
+          "estimated_cost_usd": 0.297447,
+          "cost_per_success_usd": 0.012932478260869566,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 39
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.8002257336343115,
+          "mean_judge_score": 0.7963318284424379,
+          "estimated_cost_usd": 7.0764225,
+          "cost_per_success_usd": 0.0049904248942172075,
+          "model_counts": {
+            "openai-gpt-4o": 1772
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.825497287522604,
+          "mean_judge_score": 0.8246835443037974,
+          "estimated_cost_usd": 0.4707669,
+          "cost_per_success_usd": 0.0005156263964950712,
+          "model_counts": {
+            "openai-gpt-4o-mini": 1106
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.800561797752809,
+          "mean_judge_score": 0.7997191011235955,
+          "estimated_cost_usd": 0.13721415,
+          "cost_per_success_usd": 0.00048145315789473685,
+          "model_counts": {
+            "openai-gpt-4o-mini": 356
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9213598901098901,
+          "mean_judge_score": 0.8959478021978022,
+          "estimated_cost_usd": 1.01867175,
+          "cost_per_success_usd": 0.00037967638837122625,
+          "model_counts": {
+            "openai-gpt-4o-mini": 2912
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9736842105263158,
+          "mean_judge_score": 0.9578947368421052,
+          "estimated_cost_usd": 0.0053716499999999995,
+          "cost_per_success_usd": 0.00014517972972972971,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 0.9487179487179487,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.03491055,
+          "cost_per_success_usd": 0.0009435283783783783,
+          "model_counts": {
+            "openai-gpt-4o-mini": 39
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.006082799999999999,
+          "cost_per_success_usd": 0.00025344999999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9666666666666667,
+          "estimated_cost_usd": 0.00251835,
+          "cost_per_success_usd": 0.00016789,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9,
+          "estimated_cost_usd": 0.006610799999999999,
+          "cost_per_success_usd": 0.00041317499999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.9333333333333333,
+          "mean_judge_score": 0.92,
+          "estimated_cost_usd": 0.07935,
+          "cost_per_success_usd": 0.005667857142857143,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 15
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.0026007,
+          "cost_per_success_usd": 0.00010002692307692308,
+          "model_counts": {
+            "openai-gpt-4o-mini": 27
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.0021425999999999997,
+          "cost_per_success_usd": 9.739090909090908e-05,
+          "model_counts": {
+            "openai-gpt-4o-mini": 22
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9947368421052631,
+          "estimated_cost_usd": 0.0040605,
+          "cost_per_success_usd": 0.00021371052631578947,
+          "model_counts": {
+            "openai-gpt-4o-mini": 19
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.875,
+          "mean_judge_score": 0.8833333333333333,
+          "estimated_cost_usd": 0.0042537,
+          "cost_per_success_usd": 0.00020255714285714286,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9941176470588236,
+          "estimated_cost_usd": 0.002052,
+          "cost_per_success_usd": 0.00012070588235294118,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.7647058823529411,
+          "mean_judge_score": 0.6588235294117647,
+          "estimated_cost_usd": 0.43191,
+          "cost_per_success_usd": 0.03322384615384615,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 17
+          }
+        }
+      }
+    },
+    "adaptive": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.8555070061774899,
+        "mean_judge_score": 0.8421726683742655,
+        "estimated_cost_usd": 17.11262705,
+        "cost_per_success_usd": 0.003013847666431842,
+        "model_counts": {
+          "aws-claude-3-5-sonnet-v1": 218,
+          "openai-gpt-4o": 2862,
+          "openai-gpt-4o-mini": 3557
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.48936170212765956,
+          "mean_judge_score": 0.4819148936170213,
+          "estimated_cost_usd": 0.6828285,
+          "cost_per_success_usd": 0.014844097826086955,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 83,
+            "openai-gpt-4o": 11
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.6739130434782609,
+          "mean_judge_score": 0.6739130434782609,
+          "estimated_cost_usd": 0.37114199999999997,
+          "cost_per_success_usd": 0.011972322580645161,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 46
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.6052631578947368,
+          "mean_judge_score": 0.6052631578947368,
+          "estimated_cost_usd": 0.007053149999999999,
+          "cost_per_success_usd": 0.0003066586956521739,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.6153846153846154,
+          "mean_judge_score": 0.6153846153846154,
+          "estimated_cost_usd": 0.2687315,
+          "cost_per_success_usd": 0.011197145833333333,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 31,
+            "openai-gpt-4o": 8
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.7996613995485328,
+          "mean_judge_score": 0.7956546275395033,
+          "estimated_cost_usd": 7.117914,
+          "cost_per_success_usd": 0.005023227946365561,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 26,
+            "openai-gpt-4o": 1746
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.8209764918625678,
+          "mean_judge_score": 0.8204339963833635,
+          "estimated_cost_usd": 6.92720835,
+          "cost_per_success_usd": 0.007629084085903084,
+          "model_counts": {
+            "openai-gpt-4o": 1097,
+            "openai-gpt-4o-mini": 9
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.800561797752809,
+          "mean_judge_score": 0.7997191011235955,
+          "estimated_cost_usd": 0.13721415,
+          "cost_per_success_usd": 0.00048145315789473685,
+          "model_counts": {
+            "openai-gpt-4o-mini": 356
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9213598901098901,
+          "mean_judge_score": 0.8959478021978022,
+          "estimated_cost_usd": 1.01867175,
+          "cost_per_success_usd": 0.00037967638837122625,
+          "model_counts": {
+            "openai-gpt-4o-mini": 2912
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9736842105263158,
+          "mean_judge_score": 0.9578947368421052,
+          "estimated_cost_usd": 0.0053716499999999995,
+          "cost_per_success_usd": 0.00014517972972972971,
+          "model_counts": {
+            "openai-gpt-4o-mini": 38
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 0.9487179487179487,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.03491055,
+          "cost_per_success_usd": 0.0009435283783783783,
+          "model_counts": {
+            "openai-gpt-4o-mini": 39
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.006082799999999999,
+          "cost_per_success_usd": 0.00025344999999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9666666666666667,
+          "estimated_cost_usd": 0.00251835,
+          "cost_per_success_usd": 0.00016789,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9,
+          "estimated_cost_usd": 0.006610799999999999,
+          "cost_per_success_usd": 0.00041317499999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.9333333333333333,
+          "mean_judge_score": 0.92,
+          "estimated_cost_usd": 0.07935,
+          "cost_per_success_usd": 0.005667857142857143,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 15
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.0026007,
+          "cost_per_success_usd": 0.00010002692307692308,
+          "model_counts": {
+            "openai-gpt-4o-mini": 27
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.0021425999999999997,
+          "cost_per_success_usd": 9.739090909090908e-05,
+          "model_counts": {
+            "openai-gpt-4o-mini": 22
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9947368421052631,
+          "estimated_cost_usd": 0.0040605,
+          "cost_per_success_usd": 0.00021371052631578947,
+          "model_counts": {
+            "openai-gpt-4o-mini": 19
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.875,
+          "mean_judge_score": 0.8833333333333333,
+          "estimated_cost_usd": 0.0042537,
+          "cost_per_success_usd": 0.00020255714285714286,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9941176470588236,
+          "estimated_cost_usd": 0.002052,
+          "cost_per_success_usd": 0.00012070588235294118,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.7647058823529411,
+          "mean_judge_score": 0.6588235294117647,
+          "estimated_cost_usd": 0.43191,
+          "cost_per_success_usd": 0.03322384615384615,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 17
+          }
+        }
+      }
+    },
+    "adaptive_explore": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.853849630857315,
+        "mean_judge_score": 0.8407563658279343,
+        "estimated_cost_usd": 14.6146335,
+        "cost_per_success_usd": 0.0025789012705134994,
+        "model_counts": {
+          "aws-claude-3-5-sonnet-v1": 790,
+          "openai-gpt-4o-mini": 4104,
+          "openai-gpt-4o": 1743
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.5106382978723404,
+          "mean_judge_score": 0.5031914893617021,
+          "estimated_cost_usd": 0.6821858,
+          "cost_per_success_usd": 0.014212204166666666,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 85,
+            "openai-gpt-4o-mini": 2,
+            "openai-gpt-4o": 7
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.6739130434782609,
+          "mean_judge_score": 0.6739130434782609,
+          "estimated_cost_usd": 0.358074,
+          "cost_per_success_usd": 0.011550774193548387,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 42,
+            "openai-gpt-4o": 4
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.6052631578947368,
+          "mean_judge_score": 0.6052631578947368,
+          "estimated_cost_usd": 0.01884375,
+          "cost_per_success_usd": 0.0008192934782608695,
+          "model_counts": {
+            "openai-gpt-4o-mini": 35,
+            "openai-gpt-4o": 2,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.5897435897435898,
+          "mean_judge_score": 0.5897435897435898,
+          "estimated_cost_usd": 0.24638755,
+          "cost_per_success_usd": 0.010712502173913044,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 29,
+            "openai-gpt-4o": 6,
+            "openai-gpt-4o-mini": 4
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.7906320541760722,
+          "mean_judge_score": 0.7865124153498871,
+          "estimated_cost_usd": 7.46371905,
+          "cost_per_success_usd": 0.0053274225910064235,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 510,
+            "openai-gpt-4o": 1239,
+            "openai-gpt-4o-mini": 23
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.8236889692585895,
+          "mean_judge_score": 0.8231464737793852,
+          "estimated_cost_usd": 2.76915455,
+          "cost_per_success_usd": 0.003039686663007684,
+          "model_counts": {
+            "openai-gpt-4o": 351,
+            "aws-claude-3-5-sonnet-v1": 19,
+            "openai-gpt-4o-mini": 736
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.8033707865168539,
+          "mean_judge_score": 0.8025280898876405,
+          "estimated_cost_usd": 0.6385118,
+          "cost_per_success_usd": 0.002232558741258741,
+          "model_counts": {
+            "openai-gpt-4o-mini": 272,
+            "aws-claude-3-5-sonnet-v1": 13,
+            "openai-gpt-4o": 71
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9213598901098901,
+          "mean_judge_score": 0.8965315934065934,
+          "estimated_cost_usd": 1.8037664,
+          "cost_per_success_usd": 0.0006722945956019381,
+          "model_counts": {
+            "openai-gpt-4o-mini": 2802,
+            "openai-gpt-4o": 58,
+            "aws-claude-3-5-sonnet-v1": 52
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 0.9736842105263158,
+          "mean_judge_score": 0.9552631578947368,
+          "estimated_cost_usd": 0.009008799999999999,
+          "cost_per_success_usd": 0.00024348108108108107,
+          "model_counts": {
+            "openai-gpt-4o-mini": 36,
+            "openai-gpt-4o": 1,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 0.9487179487179487,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.03491055,
+          "cost_per_success_usd": 0.0009435283783783783,
+          "model_counts": {
+            "openai-gpt-4o-mini": 39
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.0204698,
+          "cost_per_success_usd": 0.0008529083333333334,
+          "model_counts": {
+            "openai-gpt-4o-mini": 21,
+            "aws-claude-3-5-sonnet-v1": 2,
+            "openai-gpt-4o": 1
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9733333333333334,
+          "estimated_cost_usd": 0.0055686,
+          "cost_per_success_usd": 0.00037124,
+          "model_counts": {
+            "openai-gpt-4o-mini": 14,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 0.9411764705882353,
+          "mean_judge_score": 0.9,
+          "estimated_cost_usd": 0.02284965,
+          "cost_per_success_usd": 0.001428103125,
+          "model_counts": {
+            "openai-gpt-4o-mini": 16,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.9333333333333333,
+          "mean_judge_score": 0.9266666666666666,
+          "estimated_cost_usd": 0.075752,
+          "cost_per_success_usd": 0.005410857142857143,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 13,
+            "openai-gpt-4o": 2
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 0.9629629629629629,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.0129303,
+          "cost_per_success_usd": 0.0004973192307692307,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24,
+            "aws-claude-3-5-sonnet-v1": 3
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.0033787,
+          "cost_per_success_usd": 0.00015357727272727274,
+          "model_counts": {
+            "openai-gpt-4o-mini": 21,
+            "openai-gpt-4o": 1
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9947368421052631,
+          "estimated_cost_usd": 0.0109065,
+          "cost_per_success_usd": 0.0005740263157894736,
+          "model_counts": {
+            "openai-gpt-4o-mini": 18,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 0.875,
+          "mean_judge_score": 0.8833333333333333,
+          "estimated_cost_usd": 0.0042537,
+          "cost_per_success_usd": 0.00020255714285714286,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9941176470588236,
+          "estimated_cost_usd": 0.002052,
+          "cost_per_success_usd": 0.00012070588235294118,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.7647058823529411,
+          "mean_judge_score": 0.6588235294117647,
+          "estimated_cost_usd": 0.43191,
+          "cost_per_success_usd": 0.03322384615384615,
+          "model_counts": {
+            "aws-claude-3-5-sonnet-v1": 17
+          }
+        }
+      }
+    },
+    "oracle": {
+      "overall": {
+        "n": 6637,
+        "success_rate": 0.9317462709055296,
+        "mean_judge_score": 0.9138767515443724,
+        "estimated_cost_usd": 5.60459005,
+        "cost_per_success_usd": 0.0009063049886804657,
+        "model_counts": {
+          "openai-gpt-4o-mini": 5894,
+          "aws-claude-3-5-sonnet-v1": 269,
+          "openai-gpt-4o": 474
+        }
+      },
+      "domains": {
+        "Idavidrein/gpqa/gpqa_extended": {
+          "n": 94,
+          "success_rate": 0.7659574468085106,
+          "mean_judge_score": 0.7585106382978724,
+          "estimated_cost_usd": 0.16284135,
+          "cost_per_success_usd": 0.0022616854166666667,
+          "model_counts": {
+            "openai-gpt-4o-mini": 68,
+            "aws-claude-3-5-sonnet-v1": 9,
+            "openai-gpt-4o": 17
+          }
+        },
+        "TAUR-Lab/MuSR": {
+          "n": 46,
+          "success_rate": 0.8478260869565217,
+          "mean_judge_score": 0.8478260869565217,
+          "estimated_cost_usd": 0.0720504,
+          "cost_per_success_usd": 0.001847446153846154,
+          "model_counts": {
+            "openai-gpt-4o-mini": 36,
+            "aws-claude-3-5-sonnet-v1": 2,
+            "openai-gpt-4o": 8
+          }
+        },
+        "TAUR-Lab/MuSR/object_placements": {
+          "n": 38,
+          "success_rate": 0.7631578947368421,
+          "mean_judge_score": 0.7631578947368421,
+          "estimated_cost_usd": 0.03367275,
+          "cost_per_success_usd": 0.0011611293103448276,
+          "model_counts": {
+            "openai-gpt-4o-mini": 32,
+            "openai-gpt-4o": 3,
+            "aws-claude-3-5-sonnet-v1": 3
+          }
+        },
+        "TAUR-Lab/MuSR/team_allocation": {
+          "n": 39,
+          "success_rate": 0.8205128205128205,
+          "mean_judge_score": 0.8153846153846154,
+          "estimated_cost_usd": 0.0657933,
+          "cost_per_success_usd": 0.002056040625,
+          "model_counts": {
+            "openai-gpt-4o-mini": 28,
+            "aws-claude-3-5-sonnet-v1": 4,
+            "openai-gpt-4o": 7
+          }
+        },
+        "TIGER-Lab/MMLU-Pro": {
+          "n": 1772,
+          "success_rate": 0.8984198645598194,
+          "mean_judge_score": 0.8913092550790068,
+          "estimated_cost_usd": 1.96827505,
+          "cost_per_success_usd": 0.0012363536746231155,
+          "model_counts": {
+            "openai-gpt-4o-mini": 1363,
+            "openai-gpt-4o": 277,
+            "aws-claude-3-5-sonnet-v1": 132
+          }
+        },
+        "lighteval/MATH/all": {
+          "n": 1106,
+          "success_rate": 0.906871609403255,
+          "mean_judge_score": 0.9047920433996384,
+          "estimated_cost_usd": 1.12531495,
+          "cost_per_success_usd": 0.001121949102691924,
+          "model_counts": {
+            "openai-gpt-4o-mini": 1016,
+            "aws-claude-3-5-sonnet-v1": 46,
+            "openai-gpt-4o": 44
+          }
+        },
+        "lighteval/MATH/all/test": {
+          "n": 356,
+          "success_rate": 0.9101123595505618,
+          "mean_judge_score": 0.9081460674157303,
+          "estimated_cost_usd": 0.37640175,
+          "cost_per_success_usd": 0.0011617337962962961,
+          "model_counts": {
+            "openai-gpt-4o-mini": 317,
+            "aws-claude-3-5-sonnet-v1": 22,
+            "openai-gpt-4o": 17
+          }
+        },
+        "openhermes/teknium": {
+          "n": 2912,
+          "success_rate": 0.9694368131868132,
+          "mean_judge_score": 0.936298076923077,
+          "estimated_cost_usd": 1.61101305,
+          "cost_per_success_usd": 0.0005706741232731137,
+          "model_counts": {
+            "openai-gpt-4o-mini": 2772,
+            "openai-gpt-4o": 93,
+            "aws-claude-3-5-sonnet-v1": 47
+          }
+        },
+        "rungalileo/ragbench/covidqa": {
+          "n": 38,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9842105263157894,
+          "estimated_cost_usd": 0.0075162,
+          "cost_per_success_usd": 0.00019779473684210526,
+          "model_counts": {
+            "openai-gpt-4o-mini": 37,
+            "openai-gpt-4o": 1
+          }
+        },
+        "rungalileo/ragbench/cuad": {
+          "n": 39,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9717948717948718,
+          "estimated_cost_usd": 0.0648599,
+          "cost_per_success_usd": 0.001663074358974359,
+          "model_counts": {
+            "openai-gpt-4o-mini": 37,
+            "openai-gpt-4o": 2
+          }
+        },
+        "rungalileo/ragbench/delucionqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.006082799999999999,
+          "cost_per_success_usd": 0.00025344999999999995,
+          "model_counts": {
+            "openai-gpt-4o-mini": 24
+          }
+        },
+        "rungalileo/ragbench/emanual": {
+          "n": 15,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9666666666666667,
+          "estimated_cost_usd": 0.00251835,
+          "cost_per_success_usd": 0.00016789,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15
+          }
+        },
+        "rungalileo/ragbench/expertqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9588235294117647,
+          "estimated_cost_usd": 0.0162267,
+          "cost_per_success_usd": 0.0009545117647058824,
+          "model_counts": {
+            "openai-gpt-4o-mini": 16,
+            "openai-gpt-4o": 1
+          }
+        },
+        "rungalileo/ragbench/finqa": {
+          "n": 15,
+          "success_rate": 0.9333333333333333,
+          "mean_judge_score": 0.9333333333333333,
+          "estimated_cost_usd": 0.0084964,
+          "cost_per_success_usd": 0.0006068857142857143,
+          "model_counts": {
+            "openai-gpt-4o-mini": 13,
+            "openai-gpt-4o": 2
+          }
+        },
+        "rungalileo/ragbench/hagrid": {
+          "n": 27,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9666666666666667,
+          "estimated_cost_usd": 0.00468435,
+          "cost_per_success_usd": 0.00017349444444444447,
+          "model_counts": {
+            "openai-gpt-4o-mini": 26,
+            "aws-claude-3-5-sonnet-v1": 1
+          }
+        },
+        "rungalileo/ragbench/hotpotqa": {
+          "n": 22,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.990909090909091,
+          "estimated_cost_usd": 0.0021425999999999997,
+          "cost_per_success_usd": 9.739090909090908e-05,
+          "model_counts": {
+            "openai-gpt-4o-mini": 22
+          }
+        },
+        "rungalileo/ragbench/msmarco": {
+          "n": 19,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9947368421052631,
+          "estimated_cost_usd": 0.0040605,
+          "cost_per_success_usd": 0.00021371052631578947,
+          "model_counts": {
+            "openai-gpt-4o-mini": 19
+          }
+        },
+        "rungalileo/ragbench/pubmedqa": {
+          "n": 24,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9833333333333334,
+          "estimated_cost_usd": 0.0141827,
+          "cost_per_success_usd": 0.0005909458333333333,
+          "model_counts": {
+            "openai-gpt-4o-mini": 21,
+            "aws-claude-3-5-sonnet-v1": 1,
+            "openai-gpt-4o": 2
+          }
+        },
+        "rungalileo/ragbench/tatqa": {
+          "n": 17,
+          "success_rate": 1.0,
+          "mean_judge_score": 0.9941176470588236,
+          "estimated_cost_usd": 0.002052,
+          "cost_per_success_usd": 0.00012070588235294118,
+          "model_counts": {
+            "openai-gpt-4o-mini": 17
+          }
+        },
+        "rungalileo/ragbench/techqa": {
+          "n": 17,
+          "success_rate": 0.8235294117647058,
+          "mean_judge_score": 0.788235294117647,
+          "estimated_cost_usd": 0.05640495,
+          "cost_per_success_usd": 0.004028925,
+          "model_counts": {
+            "openai-gpt-4o-mini": 15,
+            "aws-claude-3-5-sonnet-v1": 2
+          }
+        }
+      }
+    }
+  }
+}

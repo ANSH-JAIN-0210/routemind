@@ -1,0 +1,131 @@
+{
+  "kind": "synthetic simulation only",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "strategies": {
+    "cheap": {
+      "accuracy": {
+        "mean": 0.5736666666666667,
+        "sample_sd": 0.01411154854965023
+      },
+      "mean_cost": {
+        "mean": 1,
+        "sample_sd": 0.0
+      },
+      "cost_per_success": {
+        "mean": 1.7441110461813913,
+        "sample_sd": 0.042405118137955555
+      },
+      "p95_latency_ms": {
+        "mean": 200,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.5396666666666666
+    },
+    "strong": {
+      "accuracy": {
+        "mean": 0.9525333333333333,
+        "sample_sd": 0.0052096776042996
+      },
+      "mean_cost": {
+        "mean": 8,
+        "sample_sd": 0.0
+      },
+      "cost_per_success": {
+        "mean": 8.398882645019263,
+        "sample_sd": 0.04600100612122842
+      },
+      "p95_latency_ms": {
+        "mean": 900,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.9533333333333334
+    },
+    "random": {
+      "accuracy": {
+        "mean": 0.7702,
+        "sample_sd": 0.013206994031876605
+      },
+      "mean_cost": {
+        "mean": 3.9882666666666666,
+        "sample_sd": 0.07627772517599542
+      },
+      "cost_per_success": {
+        "mean": 5.179280591561012,
+        "sample_sd": 0.11766124897491702
+      },
+      "p95_latency_ms": {
+        "mean": 900,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.7258333333333333
+    },
+    "static": {
+      "accuracy": {
+        "mean": 0.8488,
+        "sample_sd": 0.023826119084258846
+      },
+      "mean_cost": {
+        "mean": 4.099266666666667,
+        "sample_sd": 0.5974454631859559
+      },
+      "cost_per_success": {
+        "mean": 4.815921985976979,
+        "sample_sd": 0.5608981136542323
+      },
+      "p95_latency_ms": {
+        "mean": 900,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.7556666666666667
+    },
+    "adaptive": {
+      "accuracy": {
+        "mean": 0.9234,
+        "sample_sd": 0.006413334873334704
+      },
+      "mean_cost": {
+        "mean": 5.740866666666666,
+        "sample_sd": 0.2934483023853426
+      },
+      "cost_per_success": {
+        "mean": 6.2158686963042005,
+        "sample_sd": 0.28755349126505275
+      },
+      "p95_latency_ms": {
+        "mean": 900,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.91
+    },
+    "oracle": {
+      "accuracy": {
+        "mean": 0.995,
+        "sample_sd": 0.0018658728470829513
+      },
+      "mean_cost": {
+        "mean": 2.3626666666666667,
+        "sample_sd": 0.05887001794076235
+      },
+      "cost_per_success": {
+        "mean": 2.374607743119964,
+        "sample_sd": 0.06190166097459762
+      },
+      "p95_latency_ms": {
+        "mean": 900,
+        "sample_sd": 0.0
+      },
+      "shift_accuracy_mean": 0.9924999999999999
+    }
+  }
+}
