@@ -1,0 +1,160 @@
+{
+  "kind": "synthetic paired outcomes; no provider calls, no measured latency or billing",
+  "seed": 42,
+  "audit_pairs": 100000,
+  "independent_test_pairs": 100000,
+  "contract": {
+    "slices": [
+      "general",
+      "code",
+      "math",
+      "reasoning"
+    ],
+    "max_quality_loss": 0.05,
+    "min_cost_saving": 0.1,
+    "alpha": 0.05,
+    "min_pairs": 2000,
+    "monitor_window": 400,
+    "monitor_loss": 0.05,
+    "max_monitor_windows": 100
+  },
+  "baseline": {
+    "pairs": 100000,
+    "success_rate": 0.91914,
+    "scenario_cost_units": 1000.0,
+    "success_by_slice": {
+      "general": 0.9208,
+      "code": 0.9175,
+      "math": 0.9174666666666667,
+      "reasoning": 0.9174
+    }
+  },
+  "unrestricted_candidate": {
+    "pairs": 100000,
+    "success_rate": 0.91445,
+    "scenario_cost_units": 200.0,
+    "success_by_slice": {
+      "general": 0.92586,
+      "code": 0.9231333333333334,
+      "math": 0.9228666666666666,
+      "reasoning": 0.723
+    }
+  },
+  "gated_candidate": {
+    "pairs": 100000,
+    "success_rate": 0.92417,
+    "scenario_cost_units": 240.0,
+    "success_by_slice": {
+      "general": 0.92586,
+      "code": 0.9231333333333334,
+      "math": 0.9228666666666666,
+      "reasoning": 0.9174
+    }
+  },
+  "audit": {
+    "contract": {
+      "slices": [
+        "general",
+        "code",
+        "math",
+        "reasoning"
+      ],
+      "max_quality_loss": 0.05,
+      "min_cost_saving": 0.1,
+      "alpha": 0.05,
+      "min_pairs": 2000,
+      "monitor_window": 400,
+      "monitor_loss": 0.05,
+      "max_monitor_windows": 100
+    },
+    "baseline": {
+      "general": "strong",
+      "code": "strong",
+      "math": "strong",
+      "reasoning": "strong"
+    },
+    "candidate": {
+      "general": "cheap",
+      "code": "cheap",
+      "math": "cheap",
+      "reasoning": "cheap"
+    },
+    "approved": {
+      "general": "cheap",
+      "code": "cheap",
+      "math": "cheap",
+      "reasoning": "strong"
+    },
+    "slices": {
+      "general": {
+        "n": 50000,
+        "quality_delta": 0.00524,
+        "lower_bound": -0.007999375566353394,
+        "baseline_cost": 500.0,
+        "candidate_cost": 100.0,
+        "empirical_saving": 0.8,
+        "approved": true,
+        "reason": "passed"
+      },
+      "code": {
+        "n": 30000,
+        "quality_delta": 0.005033333333333333,
+        "lower_bound": -0.012058627027557361,
+        "baseline_cost": 300.0,
+        "candidate_cost": 60.0,
+        "empirical_saving": 0.8,
+        "approved": true,
+        "reason": "passed"
+      },
+      "math": {
+        "n": 15000,
+        "quality_delta": 0.004933333333333333,
+        "lower_bound": -0.01923834881658163,
+        "baseline_cost": 150.0,
+        "candidate_cost": 30.0,
+        "empirical_saving": 0.8,
+        "approved": true,
+        "reason": "passed"
+      },
+      "reasoning": {
+        "n": 5000,
+        "quality_delta": -0.2006,
+        "lower_bound": -0.24246658158805842,
+        "baseline_cost": 50.0,
+        "candidate_cost": 10.0,
+        "empirical_saving": 0.8,
+        "approved": false,
+        "reason": "quality_bound_failed"
+      }
+    },
+    "proposed_mix_saving": 0.76,
+    "audit_n": 100000,
+    "audit_digest": "494379ac101ac06e0d115d2936f22f3ee413339bd26bdb832152035335690716",
+    "enabled": true,
+    "release_id": "4ea0254c21707e6afde8c1a857491771fe969f604a496f7db43f7eda378567aa"
+  },
+  "drift_injection": {
+    "before": {
+      "release_id": "4ea0254c21707e6afde8c1a857491771fe969f604a496f7db43f7eda378567aa",
+      "slice": "general",
+      "model": "cheap",
+      "reason": "approved",
+      "completed_windows": 0
+    },
+    "after_restart": {
+      "release_id": "4ea0254c21707e6afde8c1a857491771fe969f604a496f7db43f7eda378567aa",
+      "slice": "general",
+      "model": "strong",
+      "reason": "drift_rollback",
+      "completed_windows": 1
+    },
+    "unaffected_slice": {
+      "release_id": "4ea0254c21707e6afde8c1a857491771fe969f604a496f7db43f7eda378567aa",
+      "slice": "code",
+      "model": "cheap",
+      "reason": "approved",
+      "completed_windows": 0
+    },
+    "paired_events": 400
+  }
+}

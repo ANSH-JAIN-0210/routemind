@@ -1,9 +1,11 @@
 """Opt-in local research gateway, not a public production service."""
 import json, os, time, secrets
 from threading import Lock
+import sqlite3
 from fastapi import FastAPI, HTTPException, Header
 from pydantic import BaseModel, Field
 from .policy import Model, Router, context
+from .release import Ledger
 
 app=FastAPI(title="RouteMind research gateway")
 lock=Lock()
@@ -40,8 +42,20 @@ async def route(req:Request,authorization:str|None=Header(default=None)):
     authenticate(authorization)
     group=context(req.prompt)
     with lock:
-        try: selection=get_router().select(group,req.max_estimated_cost,req.max_estimated_latency_ms)
+        try:
+            release_id=os.getenv("ROUTEMIND_RELEASE_ID")
+            if release_id:
+                # Explicit release mode: fail closed; never bypass the audited map.
+                db=os.environ["ROUTEMIND_RELEASE_DB"]
+                selection=Ledger(db).decide(release_id,group)
+                model=next((m for m in get_router().models if m.name==selection["model"]),None)
+                if model is None or model.cost>req.max_estimated_cost or model.latency_ms>req.max_estimated_latency_ms:
+                    raise ValueError("certified route unavailable within request estimates")
+                selection.update(estimated_cost=model.cost,estimated_latency_ms=model.latency_ms)
+            else:
+                selection=get_router().select(group,req.max_estimated_cost,req.max_estimated_latency_ms)
         except ValueError as exc: raise HTTPException(422,str(exc)) from None
+        except (KeyError, OSError, sqlite3.Error): raise HTTPException(503,"release controller unavailable") from None
     # Explicitly enabled to avoid accidental billing; no automatic retries.
     if os.getenv("ROUTEMIND_ENABLE_LIVE")!="1":
         return {"mode":"plan_only","decision":selection}

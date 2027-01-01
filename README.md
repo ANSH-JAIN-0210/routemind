@@ -1,4 +1,4 @@
-# RouteMind — research prototype v0.1
+# RouteMind — research prototype v0.3
 
 An experimental quality-aware routing layer designed to use LiteLLM's Python SDK for provider calls. This is an independent extension, **not a fork or upstream contribution yet**. Base project: https://github.com/BerriAI/litellm. The SDK and provider integration are optional; no provider credentials or LLM calls are required for the replay demo.
 
@@ -47,3 +47,52 @@ Run `pip install pyarrow`, download the official validation and test parquet fil
 python -m research.sprout_replay --validation validation-00000-of-00001.parquet --test test-00000-of-00001.parquet
 ```
 The replay evaluates three model IDs with original judge scores and token counts, using disjoint validation and test keys. Dataset name is an available context label, not a learned prompt classifier; domain-block ordering is controlled, not natural temporal drift. Score >= 0.8 defines success. Historical-style price scenario is explicit, not actual billing; measured latency is unavailable. Validate the raw file hashes against results/sprout_replay.json. See research/SPROUT_REPORT.md. Raw third-party records are not bundled.
+
+## v0.3 — Routing release control plane
+
+RouteMind now audits *changes* to a routing policy, rather than simply choosing
+the cheapest candidate. Declare a baseline, candidate map, critical slices and
+loss/cost contract. A paired, held-out audit keeps unproven or regressed slices
+on the baseline; a persistent shadow monitor revokes an approved route when
+fixed-window evidence shows degradation. A versioned release digest and
+transactional idempotent event ledger support reproducible decisions.
+
+```bash
+python -m research.release_stress
+python -m unittest discover -s tests -v
+python -m routemind.control --help
+```
+
+The synthetic stress run uses 100,000 audit + 100,000 independent test pairs
+and injects a 400-pair drift window. In the constructed scenario it rejects a
+minority-slice regression and cuts scenario cost by 76% versus the fixed
+baseline. See [report](research/RELEASE_REPORT.md) and
+[raw aggregate results](results/release_stress.json). No new LLM inference.
+
+Operator workflow:
+```bash
+python -m routemind.control audit --config contract.json --pairs audit.jsonl --output release.json
+python -m routemind.control install --db release.sqlite --report release.json
+python -m routemind.control decide --db release.sqlite --release RELEASE_ID --slice code
+python -m routemind.control observe --db release.sqlite --release RELEASE_ID --pairs shadow.jsonl
+```
+
+Config JSON has contract (slices array plus optional Contract fields), baseline
+and candidate (slice-to-model maps). Each JSONL row has event_id, slice,
+baseline_model, candidate_model, baseline_ok, candidate_ok, baseline_cost,
+candidate_cost. Use a *separate* frozen audit dataset, never training labels.
+Use unique shadow IDs for fresh paired labels. Report digest is not a signature;
+only install reports from trusted operators. SQLite stores IDs, hashes and
+aggregates, not prompts or raw answers.
+
+Gateway integration: set ROUTEMIND_RELEASE_ID and ROUTEMIND_RELEASE_DB in
+addition to the normal local gateway configuration. The existing classifier
+supplies one of general/code/math/reasoning; declare all served categories.
+Release mode routes only to the approved/baseline model, rejecting missing
+routes or models outside request estimates. No automatic shadow traffic or
+billed calls are enabled by this mode. To replay actual published SPROUT labels:
+```bash
+python -m research.release_sprout --validation validation-00000-of-00001.parquet --test test-00000-of-00001.parquet
+```
+This runner requires the source data, not bundled; the v0.3 published-data
+experiment is pending. See the report for statistical and operational limits.
